@@ -2,67 +2,80 @@
 
 ### 🎓 Electronics & Communication Engineering Undergraduate
 
-💻 Aspiring Software Developer and Hardware Developer passionate about building practical and real-world applications.
+💻 Aspiring Software & Hardware Engineer passionate about building practical and real-world projects.
 
-🚀 Currently learning and improving my skills in **Python, JavaScript, Web Development, Git & GitHub, VLSI and in Embedded Systems,**.
+🚀 Currently learning and improving my skills in **Python, JavaScript, Web Development, Embedded Systems, VLSI, Git & GitHub**.
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🎓 ECE Undergraduate
-- 📊 CGPA: **7.89**
-- 💻 Interested in **Software Development and Hardware Developments**
-- 🌱 Currently improving my programming and development skills
+- 🎓 Electronics & Communication Engineering Undergraduate
+- 💻 Interested in **Software Development**
+- 🔧 Interested in **Hardware, Embedded Systems & VLSI**
+- 🌱 Continuously improving my technical skills
 - 🔨 Enjoy building practical projects
-- 🚀 Looking for opportunities to learn, grow and contribute as a software developer
+- 🧠 Interested in problem solving and technology
+- 🚀 Looking for opportunities to learn, grow and contribute
 
 ---
 
 ## 🛠️ Skills
 
-### Programming
+### 💻 Software
 - Python
 - JavaScript
 - HTML
 - CSS
-- VLSI
-- Digital Electronics
-
-### Development
 - Web Development
-- Problem Solving
-- Git & GitHub
+
+### 🔧 Hardware & Electronics
+- Embedded Systems
+- Digital Electronics
+- Microcontrollers
+- Sensors & Modules
+- VLSI / Digital Design
+
+### 🧰 Tools
+- Git
+- GitHub
 - VS Code
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 ### 📋 Smart Attendance System
-A project focused on creating a digital attendance system to make attendance recording easier, faster and more organized.
 
-**Focus:** Application Development • Automation • Digital Systems
+A smart attendance solution designed to digitize attendance recording and reduce manual work.
+
+**Focus:** Embedded Systems • Automation • Software
+
+---
 
 ### ⚡ Low Power ALU Design
+
 A digital design project focused on implementing an Arithmetic Logic Unit while exploring techniques for reducing unnecessary power consumption.
 
-**Focus:** Digital Design • Logic Design • Simulation
+**Focus:** VLSI • Digital Logic • Low-Power Design • Simulation
 
+---
 
 ## 📚 Currently Learning
 
 - 🐍 Python
 - 🌐 JavaScript
 - 💻 Web Development
-- 🔧 Git & GitHub
-- 🧠 Data Structures & Problem Solving
+- 🔧 Embedded Systems
+- 🧠 VLSI & Digital Design
+- 📦 Git & GitHub
+- 🧩 Problem Solving
 
 ---
 
 ## 🎯 Career Goal
 
-To start my career as a **Software Developer or an Hardware Developer** and continuously grow by working on challenging real-world projects.
+To build a career where I can work across **software and hardware technologies**, develop real-world solutions and continuously improve my technical skills.
 
 ---
 
